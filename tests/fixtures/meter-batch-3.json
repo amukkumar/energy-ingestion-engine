@@ -1,0 +1,22 @@
+{
+    "readings": [
+        {
+            "meterId": "METER-001",
+            "kwhConsumedAc": 45.5,
+            "voltage": 240.2,
+            "timestamp": "2026-02-09T00:30:00Z"
+        },
+        {
+            "meterId": "METER-002",
+            "kwhConsumedAc": 52.3,
+            "voltage": 239.8,
+            "timestamp": "2026-02-09T00:30:00Z"
+        },
+        {
+            "meterId": "METER-003",
+            "kwhConsumedAc": 38.7,
+            "voltage": 241.1,
+            "timestamp": "2026-02-09T00:30:00Z"
+        }
+    ]
+}
